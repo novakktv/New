@@ -1,6 +1,6 @@
 # CLAUDE.md - AI Assistant Guide
 
-**Last Updated:** 2026-01-18
+**Last Updated:** 2026-01-25
 **Repository:** novakktv/New
 
 ## Table of Contents
@@ -20,7 +20,10 @@
 ## Repository Overview
 
 ### Purpose
-This repository is currently being initialized. Update this section with:
+
+**Status:** This repository is newly initialized and awaiting project setup.
+
+**Next Steps - Update this section with:**
 - Project description and goals
 - Target audience
 - Key features and functionality
@@ -49,21 +52,31 @@ cd New
 
 ### Directory Layout
 
-Update this section as the project structure develops:
+**Current State (Initialized Repository):**
 
 ```
 New/
 ├── .git/                  # Git version control
-├── src/                   # Source code (to be added)
-├── tests/                 # Test files (to be added)
-├── docs/                  # Documentation (to be added)
-├── config/                # Configuration files (to be added)
 └── CLAUDE.md              # This file - AI assistant guide
+```
+
+**Recommended Structure (to be created as project develops):**
+
+```
+New/
+├── .git/                  # Git version control
+├── src/                   # Source code
+├── tests/                 # Test files
+├── docs/                  # Documentation
+├── config/                # Configuration files
+└── CLAUDE.md              # AI assistant guide
 ```
 
 ### Key Directories
 
-**To be populated as project develops:**
+**Current:** No source directories exist yet.
+
+**Recommended directories to create:**
 - `/src` - Main application code
 - `/tests` - Unit, integration, and e2e tests
 - `/docs` - Additional documentation
@@ -71,11 +84,15 @@ New/
 
 ### Important Files
 
-**To be populated as project develops:**
+**Current Files:**
+- `CLAUDE.md` - AI assistant guide (this file)
+
+**Files to add based on tech stack:**
 - Configuration files (package.json, requirements.txt, etc.)
 - Build configurations
-- Environment files
-- CI/CD pipelines
+- Environment files (.env.example)
+- CI/CD pipelines (.github/workflows/)
+- README.md - Project documentation for humans
 
 ---
 
